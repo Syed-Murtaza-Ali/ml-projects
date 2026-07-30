@@ -2,7 +2,8 @@
 
 Two regression tasks on time-series sensor data: predicting a home battery's stored energy level from grid/solar/consumption signals, and predicting water pH from a multi-sensor water-quality feed. Four regression models are trained and compared per dataset, with the best model wired into a Gradio demo.
 
-📄 Full write-up: [Battery_Water_Quality_Regression_Report.pdf](Battery_Water_Quality_Regression_Report.pdf)
+📄 Full write-up: [Market_Trend_Prediction_Report.docx](Market_Trend_Prediction_Report.docx)
+🖼️ Slides: [project_presentation.pptx](project_presentation.pptx)
 
 ## Part 1 — Battery Energy Level Prediction
 
@@ -37,7 +38,6 @@ Both tree-based and instance-based models captured the sensor relationships well
 ├── data/
 │   ├── Battery.csv
 │   └── gecco2018_water_quality.csv
-├── Battery_Water_Quality_Regression_Report.pdf
 └── README.md
 ```
 
