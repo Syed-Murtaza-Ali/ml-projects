@@ -40,8 +40,6 @@ Logistic Regression on the binary framing performed best; the 3-class version is
 ├── data/
 │   ├── DT_FirmValue_IDX_Manufacturing.csv
 │   └── YTV_Protests_Ukraine_Covid_2020-22.csv
-├── Market_Trend_Prediction_Report.docx
-├── project_presentation.pptx
 └── README.md
 ```
 
